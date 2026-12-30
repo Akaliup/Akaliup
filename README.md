@@ -12,7 +12,7 @@ upstream as a pull request.
 
 <!-- PR_BADGES:START -->
 <a href="https://github.com/Akaliup?tab=followers"><img src="https://img.shields.io/github/followers/Akaliup?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
-<a href="https://github.com/search?q=is%3Apr+author%3AAkaliup+-user%3AAkaliup+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-15-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3AAkaliup+-user%3AAkaliup+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-13-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
 <a href="https://github.com/search?q=is%3Apr+author%3AAkaliup+-user%3AAkaliup+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-7-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
 <!-- PR_BADGES:END -->
 
@@ -36,7 +36,7 @@ upstream as a pull request.
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 ## Open Source Contributions
 
-> Updated 2026-12-29 · **7** merged · **15** in review · **14** issues filed
+> Updated 2026-12-30 · **7** merged · **13** in review · **14** issues filed
 
 ### Merged Pull Requests
 
@@ -57,13 +57,13 @@ upstream as a pull request.
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | Validate session ownership before returning run status | [#3187](https://github.com/agentscope-ai/agentscope/pull/3187) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | Preserve missing final newlines in file diffs | [#3244](https://github.com/agentscope-ai/agentscope/pull/3244) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | Match newline-containing filenames in glob patterns | [#3386](https://github.com/agentscope-ai/agentscope/pull/3386) |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Fix tab/space mix in langchain example snippet so it parses | [#6259](https://github.com/browser-use/browser-use/pull/6259) |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | SchemaOptimizer RecursionError on recursive pydantic models | [#6261](https://github.com/browser-use/browser-use/pull/6261) |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Accept UTF-8 BOM in custom prompt files | [#8260](https://github.com/crewAIInc/crewAI/pull/8260) |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Normalize downloaded content types | [#8833](https://github.com/crewAIInc/crewAI/pull/8833) |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Run router outcome listeners when a sibling listener pauses for human... | [#8841](https://github.com/crewAIInc/crewAI/pull/8841) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Replace deprecated asyncio.iscoroutinefunction with inspect.iscoroutinefunction | [#8863](https://github.com/crewAIInc/crewAI/pull/8863) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Replace deprecated datetime.utcnow() with naive-UTC datetime.now(timezone.utc) | [#8865](https://github.com/crewAIInc/crewAI/pull/8865) |
 
-<sub>…and 7 more open PRs - [see them on GitHub](https://github.com/search?q=is%3Apr+author%3AAkaliup+-user%3AAkaliup+is%3Aopen&type=pullrequests)</sub>
+<sub>…and 5 more open PRs - [see them on GitHub](https://github.com/search?q=is%3Apr+author%3AAkaliup+-user%3AAkaliup+is%3Aopen&type=pullrequests)</sub>
 
 Also reported **14** issues upstream (mostly crewAI, agentscope, MetaGPT).
 
